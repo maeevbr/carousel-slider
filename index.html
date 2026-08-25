@@ -8,51 +8,94 @@
 </head>
 <body>
     <div class="carousel-container">
-        <div class="carousel-wrapper">
-            <div class="carousel-slide active">
-                <img src="https://via.placeholder.com/1200x400/8B4513/FFFFFF?text=Slide+1" alt="Slide 1">
-                <div class="slide-content">
-                    <h2>Unique hôtel 4 étoiles à Verdun</h2>
+        <!-- Main carousel display -->
+        <div class="carousel-main">
+            <div class="carousel-wrapper">
+                <div class="carousel-slide active">
+                    <img src="https://via.placeholder.com/600x300/8B4513/FFFFFF?text=Slide+1" alt="Slide 1">
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="https://via.placeholder.com/600x300/1E3A5F/FFFFFF?text=Slide+2" alt="Slide 2">
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="https://via.placeholder.com/600x300/8B6914/FFFFFF?text=Slide+3" alt="Slide 3">
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="https://via.placeholder.com/600x300/4B5F8F/FFFFFF?text=Slide+4" alt="Slide 4">
+                </div>
+            </div>
+
+            <!-- Slide content -->
+            <div class="slide-content active" data-index="0">
+                <h2>Unique hôtel 4 étoiles à Verdun</h2>
+                <p>Le seul établissement de ce standing dans la ville de Verdun</p>
+            </div>
+
+            <div class="slide-content" data-index="1">
+                <h2>Spa et masseur sur place</h2>
+                <p>Un espace dédié à votre détente et votre bien-être</p>
+            </div>
+
+            <div class="slide-content" data-index="2">
+                <h2>Evènements sur mesure</h2>
+                <p>Organisation personnalisée de vos réceptions et moments importants</p>
+            </div>
+
+            <div class="slide-content" data-index="3">
+                <h2>Bar à l'intérieur de l'hôtel</h2>
+                <p>Un lieu convivial pour se détendre autour d'un verre</p>
+            </div>
+
+            <!-- Navigation dots -->
+            <div class="carousel-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+            </div>
+
+            <!-- Navigation arrows -->
+            <button class="carousel-btn prev" aria-label="Slide précédent">&#10094;</button>
+            <button class="carousel-btn next" aria-label="Slide suivant">&#10095;</button>
+        </div>
+
+        <!-- Thumbnails section -->
+        <div class="carousel-thumbnails">
+            <div class="thumbnail active" data-index="0">
+                <img src="https://via.placeholder.com/150x100/8B4513/FFFFFF?text=Slide+1" alt="Thumbnail 1">
+                <div class="thumbnail-content">
+                    <h3>Unique hôtel 4 étoiles à Verdun</h3>
                     <p>Le seul établissement de ce standing dans la ville de Verdun</p>
                 </div>
             </div>
 
-            <div class="carousel-slide">
-                <img src="https://via.placeholder.com/1200x400/1E3A5F/FFFFFF?text=Slide+2" alt="Slide 2">
-                <div class="slide-content">
-                    <h2>Spa et masseur sur place</h2>
+            <div class="thumbnail" data-index="1">
+                <img src="https://via.placeholder.com/150x100/1E3A5F/FFFFFF?text=Slide+2" alt="Thumbnail 2">
+                <div class="thumbnail-content">
+                    <h3>Spa et masseur sur place</h3>
                     <p>Un espace dédié à votre détente et votre bien-être</p>
                 </div>
             </div>
 
-            <div class="carousel-slide">
-                <img src="https://via.placeholder.com/1200x400/8B6914/FFFFFF?text=Slide+3" alt="Slide 3">
-                <div class="slide-content">
-                    <h2>Evènements sur mesure</h2>
+            <div class="thumbnail" data-index="2">
+                <img src="https://via.placeholder.com/150x100/8B6914/FFFFFF?text=Slide+3" alt="Thumbnail 3">
+                <div class="thumbnail-content">
+                    <h3>Evènements sur mesure</h3>
                     <p>Organisation personnalisée de vos réceptions et moments importants</p>
                 </div>
             </div>
 
-            <div class="carousel-slide">
-                <img src="https://via.placeholder.com/1200x400/4B5F8F/FFFFFF?text=Slide+4" alt="Slide 4">
-                <div class="slide-content">
-                    <h2>Bar à l'intérieur de l'hôtel</h2>
+            <div class="thumbnail" data-index="3">
+                <img src="https://via.placeholder.com/150x100/4B5F8F/FFFFFF?text=Slide+4" alt="Thumbnail 4">
+                <div class="thumbnail-content">
+                    <h3>Bar à l'intérieur de l'hôtel</h3>
                     <p>Un lieu convivial pour se détendre autour d'un verre</p>
                 </div>
             </div>
         </div>
-
-        <!-- Navigation dots -->
-        <div class="carousel-dots">
-            <span class="dot active" data-index="0"></span>
-            <span class="dot" data-index="1"></span>
-            <span class="dot" data-index="2"></span>
-            <span class="dot" data-index="3"></span>
-        </div>
-
-        <!-- Navigation arrows (optionnel) -->
-        <button class="carousel-btn prev" aria-label="Slide précédent">&#10094;</button>
-        <button class="carousel-btn next" aria-label="Slide suivant">&#10095;</button>
     </div>
 
     <script src="script.js"></script>
